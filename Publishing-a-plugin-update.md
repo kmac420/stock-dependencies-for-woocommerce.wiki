@@ -39,8 +39,8 @@ License URI: https://github.com/kmac420/stock-dependencies-for-woocommerce/blob/
 = 1.0 =
 * Initial release of Stock Dependencies for WooCommerce
 ```
-## Update index.php
-Update the plugin version number in the comment at the beginning of the plugin file index.php:
+## Update wc-stock-dependencies.php
+Update the plugin version number in the comment at the beginning of the plugin file wc-stock-dependencies.php:
 ```
 /*
 Plugin Name: Stock Dependencies for WooCommerce
