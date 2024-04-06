@@ -59,7 +59,8 @@ WC tested up to: 4.2
 To update the Stock Dependencies for WooCommerce plugin, the following steps are needed:
 1. Once the plugin code changes are complete and committed to the stock-dependencies-for-woocommerce git repo, the plugin code is copied to your local SVN repo:
 ```
-rsync --archive --delete /path/to/git/repo/stock-dependencies-for-woocommerce/ /path/to/svn/repo/trunk/
+rsync --archive --delete ~/Documents/GitHub/stock-dependencies-for-woocommerce/wc-stock-dependencies/* trunk
+rsync --archive --delete ~/Documents/GitHub/stock-dependencies-for-woocommerce/assets/* assets
 ```
 2. Create a directory for the release in the `tags` subdirectory:
 ```
