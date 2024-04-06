@@ -67,7 +67,7 @@ cd /path/to/svn/repo && mkdir tags/X.Y.Z
 ```
 3. Copy the plugin files into the new release directory:
 ```
-cp -r /path/to/svn/repo/trunk/* /path/to/svn/repo/tags/X.Y.Z/
+cp -r /path/to/svn/repo/trunk/wc-stock-dependencies /path/to/svn/repo/tags/X.Y.Z/
 ```
 4. Add changes to SVN and commit
 ```
